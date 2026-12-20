@@ -1,6 +1,6 @@
 ![make.fun bounty](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31.svg)
-![rank](https://make.fun/badge/inikangai14-sys/alarm-fifth-snooze/rank.svg)
-![reward](https://make.fun/badge/inikangai14-sys/alarm-fifth-snooze/reward.svg)
+![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/inikangai14-sys/alarm-fifth-snooze/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/inikangai14-sys/alarm-fifth-snooze/reward.svg)
 
 # Alarm Fifth Snooze
 
